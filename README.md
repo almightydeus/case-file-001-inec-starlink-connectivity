@@ -1,4 +1,4 @@
-![case-file-001-inec-starlink-connectivity](Screenshot from 2026-12-26 10-43-58.png)
+![INEC Starlink Investigation](./Screenshot%20from%202026-12-26%2010-43-58.png)
 
 # OSINT CASE FILE 001
 
