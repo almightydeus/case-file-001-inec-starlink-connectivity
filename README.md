@@ -1,7 +1,5 @@
 ![INEC Starlink Investigation](./Screenshot%20from%202026-12-26%2010-43-58.png)
 
-# OSINT CASE FILE 001
-
 # INEC and Starlink: Investigating Connectivity Plans for Nigeria's 2027 General Elections
 
 **Project type:** Independent OSINT Investigation  
